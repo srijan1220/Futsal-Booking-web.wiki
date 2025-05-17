@@ -1,0 +1,1 @@
+http://localhost:5000/api/user/get_all
